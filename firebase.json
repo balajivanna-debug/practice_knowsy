@@ -1,0 +1,68 @@
+{
+  "flutter": {
+    "platforms":   {
+      "android": {
+        "default": {
+          "projectId": "knowsy-1",
+          "appId": "1:957221384360:android:ed63496ad3505cb5f3129d",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "knowsy-1",
+          "appId": "1:957221384360:ios:232f6b60ac193a33f3129d",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "knowsy-1",
+          "appId": "1:957221384360:ios:232f6b60ac193a33f3129d",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "knowsy-1",
+          "configurations": {
+            "android": "1:957221384360:android:ed63496ad3505cb5f3129d",
+            "ios": "1:957221384360:ios:232f6b60ac193a33f3129d",
+            "macos": "1:957221384360:ios:232f6b60ac193a33f3129d",
+            "web": "1:957221384360:web:100598ea0dfbe97ef3129d",
+            "windows": "1:957221384360:web:f3b71049d17d78aef3129d"
+          }
+        }
+      }
+    }
+  },
+   "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "headers": [
+      {
+        "source": "/assets/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ]
+     ,
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
+
